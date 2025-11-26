@@ -1,0 +1,174 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.logo1{
+    width: 100px;
+    height: 100px;
+}
+button{
+    border: none;
+    cursor: pointer; font-size: 16px;
+    background-color: darkgreen;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 5px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    cursor: pointer;
+}
+a.nav-link{
+    text-decoration: none;
+    color: black;
+}
+a.nav-link.active{
+    text-decoration: underline;
+    color: orange;
+}
+
+.hero-heading{
+    font: bold;
+    font-size: 25px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-image{
+    width: 800px;
+}
+
+.icon{
+    width: 60px;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.intro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkgreen;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 15px;
+}
+
+.category{
+    font: bold;
+    font-size: 40px;
+}
+
+.category-menue ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    cursor: pointer;
+}
+
+.category-menue ul li:first-child{
+    background-color: darkgreen;
+    border: 2px 4px solid;
+    border-radius: 4px;
+    padding: 12px;
+    color: white;
+}
+
+.category-menue ul li{
+    border: 1px solid white;
+}
+
+.today-menu{
+    font: bold;
+    font-size: 20px;
+    text-align: center;
+}
+
+.food-price{
+    width: 260px;
+    border: 0;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px 0px rgba(2, 2, 2, 0.8);
+    margin: 5px;
+    margin-bottom: 10px;
+}
+
+.food-price img{
+    width: 260px;
+}
+
+.price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price img{
+    width: 40px;
+}
+
+.foodprices{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-icon{
+    width: 20px;
+}
+
+.footer-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.services ul{
+    list-style: none;
+    display: block;
+}
+
+.company ul{
+    list-style: none;
+    display: block;
+}
+
+.address ul{
+    list-style: none;
+    display: block;
+}
+
+.services h1{
+    text-align: left;
+}
+
+.company h1{
+    text-align: left;
+}
+
+.address h1{
+    text-align: left;
+}
